@@ -2,6 +2,17 @@
 
 Updated 2026-12-30. BC decides the order.
 
+## 0.4.1 Calmer camera and better movement: released 2026-12-30
+
+BC, 2026-12-30: "take some time to optimize the camera and movement. touch controls and right stick trying to move the camera around, moves the camera around way too fast and it makes it hard to play".
+
+- Touch look: a drag across half of a 16:9 screen turns about 90 degrees. It was 202. A steady tap does not move the view.
+- Right stick: slower, gentle on small pushes, and a turn eases in. It answers from a 12 percent push. It was 30.
+- Walking: 5 feet a second. It was 4. A small push walks slowly, and it starts and stops quickly.
+- The touch stick follows the thumb past its rim, so turning back answers at once.
+- Look speed keeps its five steps. The mouse is as before.
+- A new game starts in line with the stairs. Straight ahead goes up to the den. Before, the post between the two flights was in the way.
+
 ## 0.4.0 The real look: released 2026-12-30
 
 Version 0.4.0, Android code 4, kit 1.35.1. BC, 2026-12-30: "dont add anything else to this relesae, its been long enough, want to relase it and play".
@@ -20,6 +31,9 @@ Version 0.4.0, Android code 4, kit 1.35.1. BC, 2026-12-30: "dont add anything el
 
 ### Still open after the release
 
+- Glass (BC, 2026-12-30: "add the glass and lamp fixes to the backlog"). Up close, window and door glass is a flat blue sheet that can fill the whole view. Give it some depth: a soft dusk gradient, a faint reflection or a closed shutter. Still no view outside.
+- Door glass edges. The glass in one open door showed jagged edges on the Odin 3.
+- Lamp glow. The lamp gives the den wall and the painting a slightly green glow on the Odin 3. It should be warm.
 - A mid-range phone and an unfolded phone in the hand.
 - Meshy pieces that are not in the game yet: the 20 odd pieces of 2026-12-29, desk, bar stool, office chair, snake plant, fruit bowl and laundry basket.
 
@@ -46,6 +60,7 @@ Version 0.4.0, Android code 4, kit 1.35.1. BC, 2026-12-30: "dont add anything el
 
 ## Done
 
+- 2026-12-30: 0.4.1 Calmer camera shipped (see above).
 - 2026-12-30: 0.4.0 The real look shipped (see above).
 - 2026-11-25: 0.3.0 Weirder shipped. Bands 2 to 4 with 44 changes, four made rooms plus dining and closet, 20 keepsakes, the room book, daily goals, Gentle rooms, four achievements, the door-and-cat icon, the Space Mono title and tagline, the upright start screen framing.
 - 2026-11-22: reference review, name check, MVP plan, brief and house reference written. 45 of BC's photos of the upper level saved to `photos/raw/` (private).
