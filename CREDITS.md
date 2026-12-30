@@ -1,6 +1,12 @@
 # Credits
 
-Split Level is an original game. The house, the rooms, the doors and the room changes are built in code from data. No personal names here (G1.11).
+Split Level is an original game. The house, the rooms, the doors and the room changes are built in code from data. The furniture and the cat are models (see below). No personal names here (G1.11).
+
+## Pictures and models
+
+- The oak floors, the wall paint, the fireplace tile, the rug and the two paintings (0.4): pictures made with Google Gemini for this game from words only, then tiled or cut to size with our own tool (`tools/make_surfaces_v040.py`).
+- The furniture, the changing furniture (the wrong versions, `models/changing/`), the cabinets and the other house pieces and the black cat (0.4, `models/`): Gemini pictures of our own designs, turned into 3D models with Meshy for this game (private licence), then trimmed and lightened with our own tool (`tools/furniture_light.py`).
+- Every other surface comes from the maker's own photos or is made in code. See `art_src/TEXTURES.md`.
 
 ## Music
 

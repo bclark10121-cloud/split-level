@@ -1,6 +1,6 @@
 # Split Level
 
-A calm game about a house where every door opens onto a new room, and every room is a little weirder than the last.
+A quiet game that can turn scary, about a house where every door opens onto a new room, and every room is a little weirder than the last.
 
 Game page: https://bclark10121-cloud.github.io/split-level/
 
