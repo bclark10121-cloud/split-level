@@ -2,6 +2,15 @@
 
 Updated 2026-12-30. BC decides the order.
 
+## 0.4.2 Every door fits: released 2026-12-30
+
+BC, 2026-12-30: "Camera is much better, found that I can't get through the skinny doors."
+
+- Rooms where every door has its own size could squeeze a door near a corner to 1.9 or 2.0 feet. The player is 2 feet wide. Now no door is under 2.4 feet, and a door without room for that keeps its normal 2.67 feet.
+- An old save with a door that is too narrow opens it to 2.4 feet.
+- The door test now walks through every doorway. It used to stop in front of the closed door.
+- Skinny doors of 2.4 and 2.5 feet stay. Coming in at a slant can still catch on the frame.
+
 ## 0.4.1 Calmer camera and better movement: released 2026-12-30
 
 BC, 2026-12-30: "take some time to optimize the camera and movement. touch controls and right stick trying to move the camera around, moves the camera around way too fast and it makes it hard to play".
@@ -60,6 +69,7 @@ Version 0.4.0, Android code 4, kit 1.35.1. BC, 2026-12-30: "dont add anything el
 
 ## Done
 
+- 2026-12-30: 0.4.2 Every door fits shipped (see above).
 - 2026-12-30: 0.4.1 Calmer camera shipped (see above).
 - 2026-12-30: 0.4.0 The real look shipped (see above).
 - 2026-11-25: 0.3.0 Weirder shipped. Bands 2 to 4 with 44 changes, four made rooms plus dining and closet, 20 keepsakes, the room book, daily goals, Gentle rooms, four achievements, the door-and-cat icon, the Space Mono title and tagline, the upright start screen framing.
@@ -70,9 +80,11 @@ Version 0.4.0, Android code 4, kit 1.35.1. BC, 2026-12-30: "dont add anything el
 
 ## Now
 
-1. BC's notes on 0.4.0 (what still looks fake, which scares work, what is too much).
-2. The lower level (needs BC's lower level photos).
-3. Kit fix to propose for `common/`: the toast note stays 0 x 0 and draws off screen. Split Level works around it in `main.gd`. The fix touches every game.
+1. BC's notes on 0.4 (what still looks fake, which scares work, what is too much).
+2. The glass and lamp fixes (listed under 0.4.0, still open).
+3. Melted and stacked furniture (idea 12).
+4. The lower level (needs BC's lower level photos).
+5. Kit fix to propose for `common/`: the toast note stays 0 x 0 and draws off screen. Split Level works around it in `main.gd`. The fix touches every game.
 
 ## Asked for by BC, not built yet
 
